@@ -1,0 +1,359 @@
+{
+  "healthCheck": {
+    "httpMethod": "GET",
+    "path": "/api/v1/blogs/health",
+    "headers": {
+      "Content-Type": "application/json",
+      "Accept": "application/json",
+      "User-Agent": "AWS Lambda Console"
+    },
+    "multiValueHeaders": {},
+    "queryStringParameters": null,
+    "multiValueQueryStringParameters": null,
+    "pathParameters": null,
+    "stageVariables": null,
+    "requestContext": {
+      "resourceId": "abc123",
+      "resourcePath": "/api/v1/blogs/health",
+      "httpMethod": "GET",
+      "requestId": "c6af9ac6-7b61-11e6-9a41-93e8deadbeef",
+      "protocol": "HTTP/1.1",
+      "stage": "test",
+      "requestTimeEpoch": 1729944841000,
+      "requestTime": "26/Oct/2025:11:00:41 +0000",
+      "identity": {
+        "sourceIp": "127.0.0.1"
+      }
+    },
+    "body": null,
+    "isBase64Encoded": false
+  },
+
+  "createBlogSimple": {
+    "httpMethod": "POST",
+    "path": "/api/v1/blogs/create-blog",
+    "headers": {
+      "Content-Type": "application/json",
+      "Accept": "application/json",
+      "User-Agent": "AWS Lambda Console"
+    },
+    "multiValueHeaders": {},
+    "queryStringParameters": null,
+    "multiValueQueryStringParameters": null,
+    "pathParameters": null,
+    "stageVariables": null,
+    "requestContext": {
+      "resourceId": "abc123",
+      "resourcePath": "/api/v1/blogs/create-blog",
+      "httpMethod": "POST",
+      "requestId": "c6af9ac6-7b61-11e6-9a41-93e8deadbeef",
+      "protocol": "HTTP/1.1",
+      "stage": "test",
+      "requestTimeEpoch": 1729944841000,
+      "requestTime": "26/Oct/2025:11:00:41 +0000",
+      "identity": {
+        "sourceIp": "127.0.0.1"
+      }
+    },
+    "body": "{\"title\":\"Jio Fiber Bill Analysis - August 2025\",\"content\":\"This comprehensive blog post analyzes the Jio Fiber bill for August 2025. The bill shows a total payable amount of ₹1,414.82, which includes connectivity services (₹1,085.60) and platform services (₹329.22). The plan is Postpaid_1199_3M with unlimited data at 100 Mbps, unlimited voice calls, and subscription to 17 premium OTT apps including Netflix, Amazon Prime, Disney+ Hotstar, and more. The data usage for August was 361.619 GB, all within the unlimited plan limits. Payment was made via UPI on 09-AUG-2025. The bill also includes detailed usage statistics, plan benefits, and payment history.\",\"author\":\"Gaurav Tiwari\",\"status\":\"published\",\"tags\":[\"jio\",\"fiber\",\"bill-analysis\",\"telecom\",\"august-2025\"]}",
+    "isBase64Encoded": false
+  },
+
+  "createBlogWithFile": {
+    "httpMethod": "POST",
+    "path": "/api/v1/blogs/create-blog",
+    "headers": {
+      "Content-Type": "multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW",
+      "Accept": "application/json",
+      "User-Agent": "AWS Lambda Console"
+    },
+    "multiValueHeaders": {},
+    "queryStringParameters": null,
+    "multiValueQueryStringParameters": null,
+    "pathParameters": null,
+    "stageVariables": null,
+    "requestContext": {
+      "resourceId": "abc123",
+      "resourcePath": "/api/v1/blogs/create-blog",
+      "httpMethod": "POST",
+      "requestId": "c6af9ac6-7b61-11e6-9a41-93e8deadbeef",
+      "protocol": "HTTP/1.1",
+      "stage": "test",
+      "requestTimeEpoch": 1729944841000,
+      "requestTime": "26/Oct/2025:11:00:41 +0000",
+      "identity": {
+        "sourceIp": "127.0.0.1"
+      }
+    },
+    "body": "LS0tLS0tV2ViS2l0Rm9ybUJvdW5kYXJ5N01BNFlXeGtUclp1MGdXDQpDb250ZW50LURpc3Bvc2l0aW9uOiBmb3JtLWRhdGE7IG5hbWU9InRpdGxlIg0KDQpKaW8gRmliZXIgQmlsbCBBbmFseXNpcyAtIEF1Z3VzdCAyMDI1DQotLS0tLS1XZWJLaXRGb3JtQm91bmRhcnk3TUE0WVd4a1RyWnUwZ1cNCkNvbnRlbnQtRGlzcG9zaXRpb246IGZvcm0tZGF0YTsgbmFtZT0iY29udGVudCINCg0KVGhpcyBjb21wcmVoZW5zaXZlIGJsb2cgcG9zdCBhbmFseXplcyB0aGUgSmlvIEZpYmVyIGJpbGwgZm9yIEF1Z3VzdCAyMDI1LiBUaGUgYmlsbCBzaG93cyBhIHRvdGFsIHBheWFibGUgYW1vdW50IG9mIOKCuTEsNDE0LjgyLCB3aGljaCBpbmNsdWRlcyBjb25uZWN0aXZpdHkgc2VydmljZXMgKOKCuTEsMDg1LjYwKSBhbmQgcGxhdGZvcm0gc2VydmljZXMgKOKCuTMyOS4yMikuIFRoZSBwbGFuIGlzIFBvc3RwYWlkXzExOTlfM00gd2l0aCB1bmxpbWl0ZWQgZGF0YSBhdCAxMDAgTWJwcywgdW5saW1pdGVkIHZvaWNlIGNhbGxzLCBhbmQgc3Vic2NyaXB0aW9uIHRvIDE3IHByZW1pdW0gT1RUIGFwcHMgaW5jbHVkaW5nIE5ldGZsaXgsIEFtYXpvbiBQcmltZSwgRGlzbmV5KyBIb3RzdGFyLCBhbmQgbW9yZS4gVGhlIGRhdGEgdXNhZ2UgZm9yIEF1Z3VzdCB3YXMgMzYxLjYxOSBHQiwgYWxsIHdpdGhpbiB0aGUgdW5saW1pdGVkIHBsYW4gbGltaXRzLiBQYXltZW50IHdhcyBtYWRlIHZpYSBVUEkgb24gMDktQVVHLTIwMjUuIFRoZSBiaWxsIGFsc28gaW5jbHVkZXMgZGV0YWlsZWQgdXNhZ2Ugc3RhdGlzdGljcywgcGxhbiBiZW5lZml0cywgYW5kIHBheW1lbnQgaGlzdG9yeS4NCi0tLS0tLVdlYktpdEZvcm1Cb3VuZGFyeTdNQTRZV3hrVHJadTBnVw0KQ29udGVudC1EaXNwb3NpdGlvbjogZm9ybS1kYXRhOyBuYW1lPSJhdXRob3IiDQoNCkdhdXJhdiBUaXdhcmkNCi0tLS0tLVdlYktpdEZvcm1Cb3VuZGFyeTdNQTRZV3hrVHJadTBnVw0KQ29udGVudC1EaXNwb3NpdGlvbjogZm9ybS1kYXRhOyBuYW1lPSJzdGF0dXMiDQoNCnB1Ymxpc2hlZA0KLS0tLS0tV2ViS2l0Rm9ybUJvdW5kYXJ5N01BNFlXeGtUclp1MGdXDQpDb250ZW50LURpc3Bvc2l0aW9uOiBmb3JtLWRhdGE7IG5hbWU9InRhZ3MiDQoNCltcImppb1wiLFwiZmliZXJcIixcImJpbGwtYW5hbHlzaXNcIixcInRlbGVjb21cIixcImF1Z3VzdC0yMDI1XCJdDQotLS0tLS1XZWJLaXRGb3JtQm91bmRhcnk3TUE0WVd4a1RyWnUwZ1cNCkNvbnRlbnQtRGlzcG9zaXRpb246IGZvcm0tZGF0YTsgbmFtZT0iZmlsZSI7IGZpbGVuYW1lPSJBdWctMjAyNS5wZGYiDQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL3BkZg0KDQpbQkFTRTY0X0VOQ09ERURfUERGX0NPTlRFTlRfSEVSRV0NCi0tLS0tLVdlYktpdEZvcm1Cb3VuZGFyeTdNQTRZV3hrVHJadTBnVy0t",
+    "isBase64Encoded": true
+  },
+
+  "getAllBlogs": {
+    "httpMethod": "GET",
+    "path": "/api/v1/blogs/get-all-blogs",
+    "headers": {
+      "Content-Type": "application/json",
+      "Accept": "application/json",
+      "User-Agent": "AWS Lambda Console"
+    },
+    "multiValueHeaders": {},
+    "queryStringParameters": {
+      "page": "1",
+      "limit": "10",
+      "status": "published"
+    },
+    "multiValueQueryStringParameters": {
+      "page": ["1"],
+      "limit": ["10"],
+      "status": ["published"]
+    },
+    "pathParameters": null,
+    "stageVariables": null,
+    "requestContext": {
+      "resourceId": "abc123",
+      "resourcePath": "/api/v1/blogs/get-all-blogs",
+      "httpMethod": "GET",
+      "requestId": "c6af9ac6-7b61-11e6-9a41-93e8deadbeef",
+      "protocol": "HTTP/1.1",
+      "stage": "test",
+      "requestTimeEpoch": 1729944841000,
+      "requestTime": "26/Oct/2025:11:00:41 +0000",
+      "identity": {
+        "sourceIp": "127.0.0.1"
+      }
+    },
+    "body": null,
+    "isBase64Encoded": false
+  },
+
+  "getBlogById": {
+    "httpMethod": "GET",
+    "path": "/api/v1/blogs/get-blog/550e8400-e29b-41d4-a716-446655440000",
+    "headers": {
+      "Content-Type": "application/json",
+      "Accept": "application/json",
+      "User-Agent": "AWS Lambda Console"
+    },
+    "multiValueHeaders": {},
+    "queryStringParameters": null,
+    "multiValueQueryStringParameters": null,
+    "pathParameters": {
+      "id": "550e8400-e29b-41d4-a716-446655440000"
+    },
+    "stageVariables": null,
+    "requestContext": {
+      "resourceId": "abc123",
+      "resourcePath": "/api/v1/blogs/get-blog/{id}",
+      "httpMethod": "GET",
+      "requestId": "c6af9ac6-7b61-11e6-9a41-93e8deadbeef",
+      "protocol": "HTTP/1.1",
+      "stage": "test",
+      "requestTimeEpoch": 1729944841000,
+      "requestTime": "26/Oct/2025:11:00:41 +0000",
+      "identity": {
+        "sourceIp": "127.0.0.1"
+      }
+    },
+    "body": null,
+    "isBase64Encoded": false
+  },
+
+  "getBlogsByStatus": {
+    "httpMethod": "GET",
+    "path": "/api/v1/blogs/get-blogs-by-status/published",
+    "headers": {
+      "Content-Type": "application/json",
+      "Accept": "application/json",
+      "User-Agent": "AWS Lambda Console"
+    },
+    "multiValueHeaders": {},
+    "queryStringParameters": {
+      "page": "1",
+      "limit": "5"
+    },
+    "multiValueQueryStringParameters": {
+      "page": ["1"],
+      "limit": ["5"]
+    },
+    "pathParameters": {
+      "status": "published"
+    },
+    "stageVariables": null,
+    "requestContext": {
+      "resourceId": "abc123",
+      "resourcePath": "/api/v1/blogs/get-blogs-by-status/{status}",
+      "httpMethod": "GET",
+      "requestId": "c6af9ac6-7b61-11e6-9a41-93e8deadbeef",
+      "protocol": "HTTP/1.1",
+      "stage": "test",
+      "requestTimeEpoch": 1729944841000,
+      "requestTime": "26/Oct/2025:11:00:41 +0000",
+      "identity": {
+        "sourceIp": "127.0.0.1"
+      }
+    },
+    "body": null,
+    "isBase64Encoded": false
+  },
+
+  "deleteBlog": {
+    "httpMethod": "DELETE",
+    "path": "/api/v1/blogs/delete-blog/550e8400-e29b-41d4-a716-446655440000",
+    "headers": {
+      "Content-Type": "application/json",
+      "Accept": "application/json",
+      "User-Agent": "AWS Lambda Console"
+    },
+    "multiValueHeaders": {},
+    "queryStringParameters": null,
+    "multiValueQueryStringParameters": null,
+    "pathParameters": {
+      "id": "550e8400-e29b-41d4-a716-446655440000"
+    },
+    "stageVariables": null,
+    "requestContext": {
+      "resourceId": "abc123",
+      "resourcePath": "/api/v1/blogs/delete-blog/{id}",
+      "httpMethod": "DELETE",
+      "requestId": "c6af9ac6-7b61-11e6-9a41-93e8deadbeef",
+      "protocol": "HTTP/1.1",
+      "stage": "test",
+      "requestTimeEpoch": 1729944841000,
+      "requestTime": "26/Oct/2025:11:00:41 +0000",
+      "identity": {
+        "sourceIp": "127.0.0.1"
+      }
+    },
+    "body": null,
+    "isBase64Encoded": false
+  },
+
+  "refreshAttachmentUrl": {
+    "httpMethod": "GET",
+    "path": "/api/v1/blogs/refresh-attachment/550e8400-e29b-41d4-a716-446655440000",
+    "headers": {
+      "Content-Type": "application/json",
+      "Accept": "application/json",
+      "User-Agent": "AWS Lambda Console"
+    },
+    "multiValueHeaders": {},
+    "queryStringParameters": null,
+    "multiValueQueryStringParameters": null,
+    "pathParameters": {
+      "blogId": "550e8400-e29b-41d4-a716-446655440000"
+    },
+    "stageVariables": null,
+    "requestContext": {
+      "resourceId": "abc123",
+      "resourcePath": "/api/v1/blogs/refresh-attachment/{blogId}",
+      "httpMethod": "GET",
+      "requestId": "c6af9ac6-7b61-11e6-9a41-93e8deadbeef",
+      "protocol": "HTTP/1.1",
+      "stage": "test",
+      "requestTimeEpoch": 1729944841000,
+      "requestTime": "26/Oct/2025:11:00:41 +0000",
+      "identity": {
+        "sourceIp": "127.0.0.1"
+      }
+    },
+    "body": null,
+    "isBase64Encoded": false
+  },
+
+  "validationErrorMissingTitle": {
+    "httpMethod": "POST",
+    "path": "/api/v1/blogs/create-blog",
+    "headers": {
+      "Content-Type": "application/json",
+      "Accept": "application/json",
+      "User-Agent": "AWS Lambda Console"
+    },
+    "multiValueHeaders": {},
+    "queryStringParameters": null,
+    "multiValueQueryStringParameters": null,
+    "pathParameters": null,
+    "stageVariables": null,
+    "requestContext": {
+      "resourceId": "abc123",
+      "resourcePath": "/api/v1/blogs/create-blog",
+      "httpMethod": "POST",
+      "requestId": "c6af9ac6-7b61-11e6-9a41-93e8deadbeef",
+      "protocol": "HTTP/1.1",
+      "stage": "test",
+      "requestTimeEpoch": 1729944841000,
+      "requestTime": "26/Oct/2025:11:00:41 +0000",
+      "identity": {
+        "sourceIp": "127.0.0.1"
+      }
+    },
+    "body": "{\"content\":\"This blog post is missing a title and should trigger a validation error.\",\"author\":\"Test Author\",\"status\":\"draft\"}",
+    "isBase64Encoded": false
+  },
+
+  "validationErrorInvalidStatus": {
+    "httpMethod": "POST",
+    "path": "/api/v1/blogs/create-blog",
+    "headers": {
+      "Content-Type": "application/json",
+      "Accept": "application/json",
+      "User-Agent": "AWS Lambda Console"
+    },
+    "multiValueHeaders": {},
+    "queryStringParameters": null,
+    "multiValueQueryStringParameters": null,
+    "pathParameters": null,
+    "stageVariables": null,
+    "requestContext": {
+      "resourceId": "abc123",
+      "resourcePath": "/api/v1/blogs/create-blog",
+      "httpMethod": "POST",
+      "requestId": "c6af9ac6-7b61-11e6-9a41-93e8deadbeef",
+      "protocol": "HTTP/1.1",
+      "stage": "test",
+      "requestTimeEpoch": 1729944841000,
+      "requestTime": "26/Oct/2025:11:00:41 +0000",
+      "identity": {
+        "sourceIp": "127.0.0.1"
+      }
+    },
+    "body": "{\"title\":\"Test Blog with Invalid Status\",\"content\":\"This blog post has an invalid status value that should trigger a validation error.\",\"author\":\"Test Author\",\"status\":\"invalid_status\"}",
+    "isBase64Encoded": false
+  },
+
+  "validationErrorInvalidPagination": {
+    "httpMethod": "GET",
+    "path": "/api/v1/blogs/get-all-blogs",
+    "headers": {
+      "Content-Type": "application/json",
+      "Accept": "application/json",
+      "User-Agent": "AWS Lambda Console"
+    },
+    "multiValueHeaders": {},
+    "queryStringParameters": {
+      "page": "0",
+      "limit": "200"
+    },
+    "multiValueQueryStringParameters": {
+      "page": ["0"],
+      "limit": ["200"]
+    },
+    "pathParameters": null,
+    "stageVariables": null,
+    "requestContext": {
+      "resourceId": "abc123",
+      "resourcePath": "/api/v1/blogs/get-all-blogs",
+      "httpMethod": "GET",
+      "requestId": "c6af9ac6-7b61-11e6-9a41-93e8deadbeef",
+      "protocol": "HTTP/1.1",
+      "stage": "test",
+      "requestTimeEpoch": 1729944841000,
+      "requestTime": "26/Oct/2025:11:00:41 +0000",
+      "identity": {
+        "sourceIp": "127.0.0.1"
+      }
+    },
+    "body": null,
+    "isBase64Encoded": false
+  }
+}
